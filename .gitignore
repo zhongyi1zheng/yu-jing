@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 聊天记录 - 包含真实隐私数据
+friend_*.json
+group_*.json
+
+# 人物画像 - 包含真实个人信息
+role/
+
+# NapCat Framework - 只保留 zip，不提交解压目录
+NapCat-Framework-QCE-v*/
+
+# 第三方工具源码
+获取qq聊天记录/
+
+# IDE
+.vscode/
+
+# 打包产物
+build/
+dist/
+*.spec
+
+# 环境变量 / 密钥
+.env
+DEEPSEEK_API_KEY
